@@ -2,7 +2,7 @@
 
 Minimal Python track: does **validation F1 (val F1)** fall as **unfiltered** synthetic Q+A accumulates in a RAG index (seed-only → joint index)? Primary plot vs **`synthetic_count`**; admit quality and retrieval mix explain *why*.
 
-**Stack:** Natural Questions subsample → Ollama (`gemma` + `nomic-embed-text`) → FAISS retrieval → synthetic Q+A admits → val checkpoints with token F1, retrieval-mix counters, and drift plots.
+**Stack:** Natural Questions subsample → Ollama (`llama3.1:8b` + `nomic-embed-text`, set in `config.toml`) → FAISS retrieval → synthetic Q+A admits → val checkpoints with token F1, retrieval-mix counters, and drift plots.
 
 **Reports:** [Performance & timing](.reports/performance-report.md) · [Metrics guide](.reports/metrics-report.md) ([PDFs](.reports/))
 
@@ -45,7 +45,7 @@ uv run python experiments/default/run.py plot
 uv run python experiments/default/run.py status
 ```
 
-Open **`experiments/pilot-v1/run.py`** — full CLI and dispatch live there (logic imports from `synthetic_drift.run_experiment`).
+Each experiment’s **`run.py`** is the CLI entrypoint (logic in `synthetic_drift.run_experiment`).
 
 ### `experiments/<name>/` layout
 

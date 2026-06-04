@@ -46,4 +46,6 @@ $$
 
 In plain terms: this is an overnight-scale run, mostly because repeated validation is expensive.
 
-**Environment:** Remote A4000 GPU · Ollama · **gemma4:e4b** · **nomic-embed-text** · campus network from Mac · top-5 retrieval.
+**Environment:** Remote A4000 GPU · Ollama · **llama3.1:8b** · **nomic-embed-text** · top-4 retrieval · `generate_v2.txt`.
+
+*Wall-clock estimates above were first measured 1 Jun 2026 with **gemma4:e4b** and top-5; rerun `make timing-eval-30` after changing model or `top_k`.*

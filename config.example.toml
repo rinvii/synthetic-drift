@@ -3,7 +3,7 @@
 
 [settings]
 ollama_url = "http://127.0.0.1:11434"
-ollama_model = "gemma4:e4b"
+ollama_model = "llama3.1:8b"
 ollama_embed_model = "nomic-embed-text"
 
 chunk_size = 1500
@@ -15,11 +15,11 @@ ollama_max_retries = 3
 ollama_retry_backoff_seconds = 2.0
 loop_max_consecutive_failures = 3
 loop_failure_backoff_seconds = 5.0
-top_k = 8
+top_k = 4
 retrieve_k = 24
 neighbor_window = 1
 chunk_headers = true
-generate_prompt = "generate_v1.txt"
+generate_prompt = "generate_v2.txt"
 train_spot_check_n = 20
 bootstrap_samples = 1000
 val_every_n_admits = 10

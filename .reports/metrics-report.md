@@ -2,7 +2,7 @@
 
 This guide explains what we score, how we score it, and how to read the drift curve in plain language.
 
-For each checkpoint, we run **validation-set** questions (never used for training admits) through RAG with top-**k**=5 over a mixed index:
+For each checkpoint, we run **validation-set** questions (never used for training admits) through RAG with top-**k** from `config.toml` (`top_k`, default 8) over a mixed index:
 - **seed** passages (human-authored)
 - **synthetic** admitted Q+A
 

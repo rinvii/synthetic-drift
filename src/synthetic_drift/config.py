@@ -94,7 +94,7 @@ def load_settings(config_path: Path | None = None) -> Settings:
         ollama_url=str(
             _get(s, "ollama_url", "OLLAMA_URL", default="http://127.0.0.1:11434")
         ).rstrip("/"),
-        ollama_model=str(_get(s, "ollama_model", "OLLAMA_MODEL", default="qwen3")),
+        ollama_model=str(_get(s, "ollama_model", "OLLAMA_MODEL", default="llama3.1:8b")),
         ollama_embed_model=str(
             _get(s, "ollama_embed_model", "OLLAMA_EMBED_MODEL", default="nomic-embed-text")
         ),
@@ -113,7 +113,7 @@ def load_settings(config_path: Path | None = None) -> Settings:
         loop_failure_backoff_seconds=_get_float(
             s, "loop_failure_backoff_seconds", "LOOP_FAILURE_BACKOFF_SECONDS", default=5.0
         ),
-        top_k=_get_int(s, "top_k", "TOP_K", default=8),
+        top_k=_get_int(s, "top_k", "TOP_K", default=4),
         retrieve_k=_get_int(s, "retrieve_k", "RETRIEVE_K", default=24),
         neighbor_window=_get_int(s, "neighbor_window", "NEIGHBOR_WINDOW", default=1),
         chunk_headers=bool(_get(s, "chunk_headers", "CHUNK_HEADERS", default=True)),

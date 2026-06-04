@@ -29,7 +29,7 @@ subsample:
 test-ollama:
 	uv run synthetic-test-ollama
 
-# --- Timing probes (GPU Ollama on 11435 should be warm; see timing-help) ---
+# --- Timing probes (Ollama should be warm; see timing-help) ---
 TIMING_N ?= 24
 
 timing-help:
