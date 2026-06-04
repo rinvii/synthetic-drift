@@ -1,0 +1,32 @@
+# Copy to config.toml and set your remote Ollama host.
+# Uppercase keys (OLLAMA_URL, …) also work — same as cli/config.toml.
+
+[settings]
+ollama_url = "http://127.0.0.1:11434"
+ollama_model = "gemma4:e4b"
+ollama_embed_model = "nomic-embed-text"
+
+chunk_size = 1500
+chunk_overlap = 150
+max_passage_chars = 12000
+embed_workers = 4
+eval_workers = 2
+ollama_max_retries = 3
+ollama_retry_backoff_seconds = 2.0
+loop_max_consecutive_failures = 3
+loop_failure_backoff_seconds = 5.0
+top_k = 8
+retrieve_k = 24
+neighbor_window = 1
+chunk_headers = true
+generate_prompt = "generate_v1.txt"
+train_spot_check_n = 20
+bootstrap_samples = 1000
+val_every_n_admits = 10
+# Cap measure pool / drift admits (omit or comment out for full subsampled pools)
+val_limit = 50
+train_limit = 500
+
+data_dir = "data"
+index_dir = "data/index"
+results_dir = "results"

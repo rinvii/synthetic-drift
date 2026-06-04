@@ -1,0 +1,8 @@
+Use only the context below to answer the question. Prefer a short phrase when the answer is a name, date, or fact.
+
+Context:
+{context}
+
+Question: {question}
+
+Answer:

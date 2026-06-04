@@ -1,0 +1,41 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local config (may contain internal Ollama hosts)
+config.toml
+**/config.snapshot.toml
+
+# Datasets, FAISS indexes, eval scratch
+data/
+results/
+logs/
+
+# Experiment run directories (artifacts, manifests, val checkpoints)
+experiments/*
+!experiments/README.md
+!experiments/_template/
+!experiments/_template/**
+
+# Internal planning notes
+.plans/
+
+# Large / generated artifacts (belt-and-suspenders)
+*.faiss
+*.faiss.*
+*.partial
+*.log
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

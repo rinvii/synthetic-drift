@@ -1,0 +1,17 @@
+# make experiment-init EXP=myrun
+
+run_name = "REPLACE_NAME"
+run_dir = "experiments/REPLACE_NAME"
+steps_per_invoke = 1
+
+[seed]
+faiss = "data/index/seed.faiss"
+id_map = "data/index/seed_id_map.json"
+records = "data/records/seed.jsonl"
+
+[protocol]
+train_limit = 500
+val_limit = 100
+val_every_n_admits = 25
+shuffle_seed = 42
+skip_initial_val = true
